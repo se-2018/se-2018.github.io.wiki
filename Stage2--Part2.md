@@ -1,9 +1,4 @@
----
-layout: page
-title: Part 2
-parent: Stage2.md
-weight: 1
----
+
 
 # Part2：Bug Variations
 

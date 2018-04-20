@@ -1,9 +1,4 @@
----
-layout: page
-title: Part 4
-parent: Stage2.md
-weight: 3
----
+
 
 # Part4：Interacting Objects
 

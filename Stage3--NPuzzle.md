@@ -1,9 +1,4 @@
----
-layout: page
-title: N-Puzzle
-parent: Stage3.md
-weight: 3
----
+
 
 # N-Puzzle
 

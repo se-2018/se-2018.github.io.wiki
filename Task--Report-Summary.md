@@ -1,7 +1,4 @@
----
-layout: page
-menu: false
----
+
 
 
 # 阶段三 实训总结报告(summaryreport.md)

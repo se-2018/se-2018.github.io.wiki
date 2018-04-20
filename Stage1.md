@@ -1,8 +1,4 @@
----
-layout: page
-title: 阶段1：项目启动
-weight: 2
----
+
 
 # GridWorld阶段1：项目启动
 

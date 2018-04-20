@@ -1,9 +1,4 @@
----
-layout: page
-title: Part 1
-parent: Stage1.md
-weight: 2
----
+
 
 # Part1：Observing and Experimenting with GridWorld
 

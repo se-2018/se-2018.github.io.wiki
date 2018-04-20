@@ -1,8 +1,4 @@
----
-layout: page
-title: FAQ
-weight: 5
----
+
 
 ## FAQ
 

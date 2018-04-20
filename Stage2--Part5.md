@@ -1,9 +1,4 @@
----
-layout: page
-title: Part 5
-parent: Stage2.md
-weight: 4
----
+
 
 # Part5：Grid Data Structures
 

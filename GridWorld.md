@@ -1,8 +1,4 @@
----
-layout: page
-title: GridWorld
-weight: 1
----
+
 
 # GridWorld
 

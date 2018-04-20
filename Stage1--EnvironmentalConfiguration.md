@@ -1,9 +1,4 @@
----
-layout: page
-title: 环境配置
-parent: Stage1.md
-weight: 3
----
+
 
 # 环境配置及GridWorld运行指南
 

@@ -1,8 +1,4 @@
----
-layout: page
-title: 概述
-menu: false
----
+
 
 
 Welcome to the gridworld wiki!

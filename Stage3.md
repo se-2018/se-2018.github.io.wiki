@@ -1,8 +1,4 @@
----
-layout: page
-title: 阶段3：扩展任务
-weight: 4
----
+
 
 # GridWorld阶段3：扩展任务
 

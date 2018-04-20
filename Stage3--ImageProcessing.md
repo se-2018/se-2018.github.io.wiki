@@ -1,9 +1,4 @@
----
-layout: page
-title: ImageProcessing
-parent: Stage3.md
-weight: 1
----
+
 
 # ImageProcessing
 

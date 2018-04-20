@@ -1,9 +1,4 @@
----
-layout: page
-title: MazeBug
-parent: Stage3.md
-weight: 2
----
+
 
 # MazeBug
 

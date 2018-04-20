@@ -1,8 +1,4 @@
----
-layout: page
-title: Hidden Page
-menu: false
----
+
 
 ## 概述
 

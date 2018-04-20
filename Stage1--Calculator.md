@@ -1,9 +1,4 @@
----
-layout: page
-title: Java小程序
-parent: Stage1.md
-weight: 1
----
+
 
 ## Java小程序完成要求
 

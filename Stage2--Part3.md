@@ -1,9 +1,4 @@
----
-layout: page
-title: Part 3
-parent: Stage2.md
-weight: 2
----
+
 
 # Part3：GridWorld Classes and Interfaces
 

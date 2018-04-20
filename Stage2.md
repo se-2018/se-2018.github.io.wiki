@@ -1,8 +1,4 @@
----
-layout: page
-title: 阶段2：基本任务
-weight: 3
----
+
 
 # GridWorld阶段2：基本任务
 

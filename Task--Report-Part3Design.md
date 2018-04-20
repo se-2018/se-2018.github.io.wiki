@@ -1,7 +1,4 @@
----
-layout: page
-menu: false
----
+
 
 
 阶段二 Part3 设计文档(designreport.md)提交

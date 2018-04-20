@@ -1,9 +1,4 @@
----
-layout: page
-title: 评审表
-parent: Stage2.md
-weight: 0
----
+
 
 ## GridWorld阶段2评审表
 
